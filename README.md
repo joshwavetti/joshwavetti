@@ -1,7 +1,7 @@
 # Hi, I'm Joshwa 👋
 
 **Cloud & DevOps Engineer** based in Paderborn, Germany  
-M.Sc. Informatik @ Universität Paderborn (graduating March 2026)
+M.Sc. Informatik @ Universität Paderborn
 
 ---
 
@@ -17,7 +17,7 @@ M.Sc. Informatik @ Universität Paderborn (graduating March 2026)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D4?style=flat&logo=azuredevops&logoColor=white)
 ![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat&logo=argo&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white)
+
 
 **Development**  
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
